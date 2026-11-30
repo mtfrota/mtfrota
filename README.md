@@ -145,7 +145,7 @@ Busco minha **primeira oportunidade como desenvolvedor** para contribuir com pro
 | Curso | Instituição | Período |
 |---|---|---|
 | Desenvolvimento Web Full Stack | Digital College Brasil | 2023 – 2024 |
-| Análise e Desenvolvimento de Sistemas | Estácio | 2022 |
+| Análise e Desenvolvimento de Sistemas | Estácio 
 | Curso Profissionalizante de Informática | Cedaspy | 2017 – 2019 |
 
 ---
